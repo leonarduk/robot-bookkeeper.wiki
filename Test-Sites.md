@@ -1,0 +1,1 @@
+To create a developer version of FreeAgent sign up at https://signup.sandbox.freeagent.com/signup
