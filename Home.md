@@ -3,3 +3,5 @@
 * [Code reviews](https://reviewable.io/reviews/leonarduk/robot-bookkeeper#-)
 * [Test Code Coverage](https://codecov.io/gh/leonarduk/robot-bookkeeper)
 * [Technical Debt](https://www.codacy.com/app/github_65/robot-bookkeeper/dashboard)
+* [Maven Central](http://search.maven.org/#search%7Cga%7C1%7Cleonarduk)
+* [Sona Type](https://oss.sonatype.org/content/groups/public/com/leonarduk/)
