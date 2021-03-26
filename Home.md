@@ -1,5 +1,5 @@
 * [KanBan Board](https://huboard.com/leonarduk/robot-bookkeeper)
-* [CI Build server](https://travis-ci.org/leonarduk/robot-bookkeeper)
+* [CI Build server](https://www.travis-ci.com/github/leonarduk/robot-bookkeeper)
 * [Code reviews](https://reviewable.io/reviews/leonarduk/robot-bookkeeper#-)
 * [Test Code Coverage](https://codecov.io/gh/leonarduk/robot-bookkeeper)
 * [Technical Debt](https://www.codacy.com/app/github_65/robot-bookkeeper/dashboard)
